@@ -54,5 +54,6 @@ node_modules/
 # AI/design reference bundles
 Redesign Fantasy Football App/
 
-# Markdown docs (except root-level if needed)
-*.md
+# Markdown docs (subdirectories only, keep root-level tracked)
+**/**/*.md
+!/*.md
