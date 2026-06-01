@@ -50,3 +50,9 @@ node_modules/
 # Local DBs
 *.db
 *.sqlite
+
+# AI/design reference bundles
+Redesign Fantasy Football App/
+
+# Markdown docs (except root-level if needed)
+*.md
